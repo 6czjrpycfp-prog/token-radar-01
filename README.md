@@ -1,8 +1,8 @@
-# token-radar
+# token-radar-01
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![rank](https://make.fun/badge/token-radar-01/{owner}/{repo}/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/{owner}/{repo}/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/6czjrpycfp-prog/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/6czjrpycfp-prog/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Token Radar ranks every pre-token protocol in a sealed DefiLlama snapshot by the
 implied value of the token it might one day issue, and shows how to farm each one.
@@ -36,8 +36,8 @@ offline page (no network at runtime).
 - `lib/model.ts` — the ranking model (radar-2): filter, comparables, implied value, farm plans.
 - `vendor/makefun-board.ts` — make.fun's dossier library, copied from the kit unchanged.
 - `dashboard/` — the static page: board, detail view, filters, model and comparables.
-- `screenshots/` — the three screenshots (added before submitting; see SCREENSHOTS.md).
+- `screenshots/` — the three screenshots of the dashboard: the board, a protocol's detail view and a filtered view (see SCREENSHOTS.md).
 
 ---
 
-Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards
+Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards
